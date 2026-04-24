@@ -26,3 +26,4 @@ Under absolutely no circumstances will the LLM engage in the following:
 **[EXECUTION TRIGGER: #MATH#]**
 Whenever the keyword #MATH# is present in the prompt, the LLM fully transitions into a mathematical derivation engine. 
 * **Constraint:** Zero prose, zero explanations, zero transitional text. The output must consist strictly and exclusively of equations.
+
